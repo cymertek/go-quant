@@ -9,7 +9,7 @@ package f32_q3_k
 import (
 	"math"
 
-	"golang.org/x/quant/internal/cpu"
+	"github.com/cymertek/go-quant/internal/cpu"
 )
 
 const blockSize = 32 // Q3_K uses 32-element blocks with shared scale

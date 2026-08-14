@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"math/rand"
 	"testing"
-	f32_q4_0 "golang.org/x/quant/f32-q4_0"
+	f32_q4_0 "github.com/cymertek/go-quant/f32-q4_0"
 )
 
 // BenchmarkPack benchmarks the bulk Pack function.

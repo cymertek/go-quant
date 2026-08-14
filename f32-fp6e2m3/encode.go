@@ -10,7 +10,7 @@ package f32_fp6e2m3
 import (
 	"math"
 
-	"golang.org/x/quant/internal/cpu"
+	"github.com/cymertek/go-quant/internal/cpu"
 )
 
 // fp6e2m3DecodeTable[64] maps each possible raw code byte to its decoded float32 value.

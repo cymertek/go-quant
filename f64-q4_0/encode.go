@@ -8,7 +8,7 @@ package f64_q4_0
 import (
 	"math"
 
-	"golang.org/x/quant/internal/cpu"
+	"github.com/cymertek/go-quant/internal/cpu"
 )
 
 const blockSize = 32 // Q4_0 uses 32-element blocks with shared scale

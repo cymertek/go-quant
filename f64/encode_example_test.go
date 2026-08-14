@@ -3,7 +3,7 @@ package f64_test
 import (
 	"fmt"
 	"sort"
-	f64 "golang.org/x/quant/f64"
+	f64 "github.com/cymertek/go-quant/f64"
 )
 
 // ExampleQuants demonstrates iterating over all available quantization formats for float64.

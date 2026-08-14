@@ -2,7 +2,7 @@ package f64_q1_k_test
 
 import (
 	"fmt"
-	"golang.org/x/quant/f64-q1_k"
+	"github.com/cymertek/go-quant/f64-q1_k"
 )
 
 func ExamplePack() {

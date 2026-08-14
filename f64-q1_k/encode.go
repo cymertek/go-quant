@@ -9,7 +9,7 @@ package f64_q1_k
 import (
 	"math"
 
-	"golang.org/x/quant/internal/cpu"
+	"github.com/cymertek/go-quant/internal/cpu"
 )
 
 const blockSize = 32 // Q1_K uses 32-element blocks with shared scale

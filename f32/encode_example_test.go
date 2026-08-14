@@ -3,7 +3,7 @@ package f32_test
 import (
 	"fmt"
 	"sort"
-	f32 "golang.org/x/quant/f32"
+	f32 "github.com/cymertek/go-quant/f32"
 )
 
 // ExampleQuants demonstrates iterating over all available quantization formats.

@@ -2,7 +2,7 @@ package f32_q3_k_test
 
 import (
 	"fmt"
-	"golang.org/x/quant/f32-q3_k"
+	"github.com/cymertek/go-quant/f32-q3_k"
 )
 
 func ExamplePack() {

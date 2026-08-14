@@ -3,7 +3,7 @@ package f32_q4_0_test
 import (
 	"bytes"
 	"fmt"
-	f32_q4_0 "golang.org/x/quant/f32-q4_0"
+	f32_q4_0 "github.com/cymertek/go-quant/f32-q4_0"
 )
 
 func ExampleReader() {

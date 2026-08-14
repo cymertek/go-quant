@@ -2,7 +2,7 @@ package f32_q4_0_test
 
 import (
 	"fmt"
-	"golang.org/x/quant/f32-q4_0"
+	"github.com/cymertek/go-quant/f32-q4_0"
 )
 
 func ExamplePack() {

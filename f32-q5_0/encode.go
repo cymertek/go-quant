@@ -8,7 +8,7 @@ package f32_q5_0
 import (
 	"math"
 
-	"golang.org/x/quant/internal/cpu"
+	"github.com/cymertek/go-quant/internal/cpu"
 )
 
 const blockSize = 32 // Q5_0 uses 32-element blocks with shared scale

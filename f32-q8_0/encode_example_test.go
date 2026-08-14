@@ -2,7 +2,7 @@ package f32_q8_0_test
 
 import (
 	"fmt"
-	"golang.org/x/quant/f32-q8_0"
+	"github.com/cymertek/go-quant/f32-q8_0"
 )
 
 func ExamplePack() {
